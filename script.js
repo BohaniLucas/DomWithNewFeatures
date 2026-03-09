@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded" , ()=>{
 
         let doesExist = false;
 
-        let target = null;
+        // let target = null;
 
         // for(let i = 0; i < galleryForSearch.length ; i ++){
             
@@ -130,9 +130,8 @@ document.addEventListener("DOMContentLoaded" , ()=>{
                 img.style.display = "none";
 
                 setTimeout(()=>{
-
-                    img.style.display = "inline";
                     
+                    img.style.display = "inline";
                 } , 6000)
             }
 
