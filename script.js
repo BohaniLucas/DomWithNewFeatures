@@ -91,20 +91,51 @@ document.addEventListener("DOMContentLoaded" , ()=>{
 
         let target = null;
 
-        for(let i = 0; i < galleryForSearch.length ; i ++){
+        // for(let i = 0; i < galleryForSearch.length ; i ++){
             
-            if(cleanedInput === galleryForSearch[i].alt.toLowerCase()){
+        //     if(cleanedInput === galleryForSearch[i].alt.toLowerCase()){
                 
+        //         doesExist = true;
+
+        //         galleryForSearch[i].style.border = "5px solid pink";
+
+        //         setTimeout(() => {
+        //             galleryForSearch[i].style.border = "none";
+        //         } , 6000);
+
+        //     }
+   
+        // }
+
+        for(let i = 0; i < galleryForSearch.length; i++){
+
+            const img = galleryForSearch[i];
+
+            if(img.alt.toLowerCase() === cleanedInput){
+
+                img.style.display = "inline";
+
                 doesExist = true;
 
-                galleryForSearch[i].style.border = "5px solid pink";
+                img.style.border = "5px solid pink";
 
-                setTimeout(() => {
-                    galleryForSearch[i].style.border = "none";
-                } , 6000);
+                setTimeout(()=>{
 
+                    img.style.border = "none";
+
+                },6000)
+
+            }else{
+
+                img.style.display = "none";
+
+                setTimeout(()=>{
+
+                    img.style.display = "inline";
+                    
+                } , 6000)
             }
-   
+
         }
 
         if(!doesExist){
